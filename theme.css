@@ -1,5 +1,5 @@
 /*
- * Lumen Docs 0.1.3
+ * Lumen Docs 0.1.4
  * Cloud white, ink-blue headings, and clear semantic color for Obsidian.
  * Copyright (c) 2026 Zheng and Lumen Docs contributors. MIT License.
  */
@@ -103,8 +103,8 @@ body {
   --h2-color: var(--lumen-heading-section);
   --h3-color: var(--lumen-heading-secondary);
   --h4-color: var(--text-normal);
-  --h5-color: var(--text-normal);
-  --h6-color: var(--text-muted);
+  --h5-color: var(--lumen-heading-h5);
+  --h6-color: var(--lumen-heading-h6);
   --bold-color: inherit;
   --italic-color: inherit;
   --p-spacing: calc(var(--font-text-size) * var(--lumen-paragraph-spacing, .8));
@@ -141,7 +141,7 @@ body {
   --callout-border-width: 1px;
   --callout-border-opacity: .2;
   --blockquote-font-style: normal;
-  --blockquote-color: var(--text-normal);
+  --blockquote-color: var(--lumen-quote-text);
   --blockquote-border-thickness: 2px;
   --blockquote-border-color: var(--lumen-quote-border);
   --blockquote-background-color: var(--lumen-quote-background);
@@ -249,17 +249,21 @@ body {
   --accent-s: 83%;
   --accent-l: 53%;
   --color-accent: #2563eb;
-  --lumen-heading-primary: #173b70;
-  --lumen-heading-section: #2458ae;
-  --lumen-heading-secondary: #315c8f;
+  --lumen-heading-primary: #172554;
+  --lumen-heading-section: #1e40af;
+  --lumen-heading-secondary: #334e7b;
+  --lumen-heading-h5: #4b5b75;
+  --lumen-heading-h6: #60708b;
   --lumen-table-header: #e4edff;
   --lumen-tag-tint: 12%;
-  --lumen-quote-border: #3976e5;
-  --lumen-quote-background: #f3f6fc;
-  --lumen-highlight: #ffe38c;
-  --lumen-callout-tint: 9%;
-  --lumen-callout-border: 18%;
-  --lumen-callout-alert-tint: 11%;
+  --lumen-quote-border: #9db8e0;
+  --lumen-quote-background: #f7f9fc;
+  --lumen-quote-text: #374151;
+  --lumen-highlight: #ffe7b8;
+  --lumen-highlight-text: #1f2329;
+  --lumen-callout-tint: 8%;
+  --lumen-callout-border: 22%;
+  --lumen-callout-alert-tint: 10%;
   --lumen-callout-alert-border: 32%;
   --lumen-callout-strong-tint: 11%;
   --lumen-callout-strong-border: 40%;
@@ -267,22 +271,22 @@ body {
   --nav-item-background-active: #dce8ff;
   --nav-item-color-active: #1749ab;
   --code-normal: #1f2329;
-  --code-comment: #5b6c84;
-  --code-keyword: #6742b8;
-  --code-function: #1f5ed6;
-  --code-string: #236d4b;
-  --code-value: #9a4b15;
-  --code-important: #9a4b15;
+  --code-comment: #64748b;
+  --code-keyword: #6d43de;
+  --code-function: #1d4ed8;
+  --code-string: #2f7a4d;
+  --code-value: #b45309;
+  --code-important: #b45309;
   --code-operator: #536075;
   --code-property: #7b477c;
   --code-punctuation: #536075;
-  --code-tag: #9d3f57;
-  --lumen-info: #1f5ed6;
-  --lumen-tip: #086d75;
-  --lumen-success: #1f774d;
-  --lumen-warning: #965000;
-  --lumen-danger: #b53147;
-  --lumen-example: #6d46bc;
+  --code-tag: #a91f54;
+  --lumen-info: #1d4ed8;
+  --lumen-tip: #0f766e;
+  --lumen-success: #30612f;
+  --lumen-warning: #9b5a0e;
+  --lumen-danger: #a91f54;
+  --lumen-example: #6d43de;
   --lumen-neutral: #4e607a;
 }
 
@@ -326,40 +330,44 @@ body {
   --accent-s: 65%;
   --accent-l: 51%;
   --color-accent: #91b9ff;
-  --lumen-heading-primary: #d1e2ff;
-  --lumen-heading-section: #a3c2f5;
-  --lumen-heading-secondary: #b7cff2;
+  --lumen-heading-primary: #dbeafe;
+  --lumen-heading-section: #93c5fd;
+  --lumen-heading-secondary: #bfd4f2;
+  --lumen-heading-h5: #94a6c2;
+  --lumen-heading-h6: #7e91ad;
   --lumen-table-header: #223d61;
   --lumen-tag-tint: 18%;
-  --lumen-quote-border: #6b9fff;
-  --lumen-quote-background: #1d2a3e;
-  --lumen-highlight: #5a4519;
-  --lumen-callout-tint: 12%;
-  --lumen-callout-border: 24%;
-  --lumen-callout-alert-tint: 15%;
-  --lumen-callout-alert-border: 38%;
+  --lumen-quote-border: #4b6d9e;
+  --lumen-quote-background: #1b253a;
+  --lumen-quote-text: #cbd7ea;
+  --lumen-highlight: rgb(255 210 138 / 18%);
+  --lumen-highlight-text: #fff3d6;
+  --lumen-callout-tint: 11%;
+  --lumen-callout-border: 26%;
+  --lumen-callout-alert-tint: 14%;
+  --lumen-callout-alert-border: 36%;
   --lumen-callout-strong-tint: 15%;
   --lumen-callout-strong-border: 48%;
   --code-background: #1e2b42;
   --nav-item-background-active: #253f66;
   --nav-item-color-active: #bbd4ff;
   --code-normal: #e2eaf6;
-  --code-comment: #9aa6b8;
-  --code-keyword: #c2a4f4;
-  --code-function: #a8c5ff;
-  --code-string: #9fd6b0;
-  --code-value: #efba86;
-  --code-important: #efba86;
-  --code-operator: #b3bfd1;
+  --code-comment: #7e91ad;
+  --code-keyword: #d8c8ff;
+  --code-function: #60a5fa;
+  --code-string: #a8cba0;
+  --code-value: #ffd28a;
+  --code-important: #ffd28a;
+  --code-operator: #9db0ca;
   --code-property: #d4b0da;
-  --code-punctuation: #b3bfd1;
-  --code-tag: #e8a4b5;
-  --lumen-info: #91b9ff;
-  --lumen-tip: #6ccecc;
-  --lumen-success: #82d8a4;
-  --lumen-warning: #f4c16f;
-  --lumen-danger: #ff9bae;
-  --lumen-example: #c7abff;
+  --code-punctuation: #9db0ca;
+  --code-tag: #f9a8c4;
+  --lumen-info: #93c5fd;
+  --lumen-tip: #b6f7d4;
+  --lumen-success: #a8cba0;
+  --lumen-warning: #ffd28a;
+  --lumen-danger: #f9a8c4;
+  --lumen-example: #d8c8ff;
   --lumen-neutral: #b3c4df;
 }
 
@@ -475,7 +483,7 @@ body:not(.is-mobile) .workspace-leaf-content[data-type="outline"] .tree-item-sel
 
 .search-result-file-matched-text {
   background-color: var(--lumen-highlight);
-  color: var(--text-normal);
+  color: var(--lumen-highlight-text);
   border-radius: 2px;
 }
 
@@ -572,9 +580,9 @@ body:not(.is-mobile) .workspace-leaf-content[data-type="outline"] .tree-item-sel
 .callout {
   margin: var(--p-spacing) 0;
   border-inline-start-width: 3px;
-  border-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-border), transparent);
+  border-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-border), transparent);
   border-inline-start-color: var(--callout-color);
-  background-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-tint), var(--background-primary));
+  background-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-tint), var(--background-primary));
   box-shadow: none;
   mix-blend-mode: normal;
 }
@@ -585,9 +593,9 @@ body:not(.is-mobile) .workspace-leaf-content[data-type="outline"] .tree-item-sel
 [data-callout="danger"],[data-callout="error"],[data-callout="failure"],
 [data-callout="fail"],[data-callout="missing"],[data-callout="bug"]) {
   border-inline-start-width: 4px;
-  border-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-alert-border), transparent);
+  border-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-alert-border), transparent);
   border-inline-start-color: var(--callout-color);
-  background-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-alert-tint), var(--background-primary));
+  background-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-alert-tint), var(--background-primary));
 }
 
 body.lumen-callout-outline {
@@ -634,9 +642,9 @@ body.lumen-callout-outline {
 
 body.lumen-callout-strong .callout {
   border-inline-start-width: 4px;
-  border-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-strong-border), transparent);
+  border-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-strong-border), transparent);
   border-inline-start-color: var(--callout-color);
-  background-color: color-mix(in srgb, var(--callout-color) var(--lumen-callout-strong-tint), var(--background-primary));
+  background-color: color-mix(in oklch, var(--callout-color) var(--lumen-callout-strong-tint), var(--background-primary));
 }
 
 body.lumen-callout-outline .callout {
@@ -679,7 +687,7 @@ body.lumen-callout-outline .callout {
 
 .markdown-source-view.mod-cm6 .cm-highlight, .markdown-rendered mark {
   background: var(--lumen-highlight);
-  color: inherit;
+  color: var(--lumen-highlight-text);
   border-radius: 3px;
   box-decoration-break: clone;
 }

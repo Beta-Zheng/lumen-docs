@@ -8,9 +8,9 @@
 
 支持浅色与深色外观，适用于实时预览和阅读视图。主题使用原生 CSS 变量，不需要额外插件、字体或网络服务。
 
-当前版本：**0.1.3**。
+当前版本：**0.1.4**。
 
-0.1.3 带来接近白色的浅色侧栏，以及更柔和的文档排版。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
+0.1.4 在保留云白与夜蓝背景基调的前提下，优化了标题梯度、引用权重、OKLCH 语义高亮块、深色文字高亮与代码语法区分度。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
 
 ## 预览
 
@@ -130,12 +130,12 @@ console.log(message);
 | 侧栏背景 | `#F9FBFD` | `#111A2B` |
 | 正文文字 | `#1F2329` | `#E2EAF6` |
 | 次要文字 | `#596B85` | `#AEBBD0` |
-| 文档标题 | `#173B70` | `#D1E2FF` |
-| 章节标题 | `#2458AE` | `#A3C2F5` |
+| 文档标题 | `#172554` | `#DBEAFE` |
+| 章节标题 | `#1E40AF` | `#93C5FD` |
 | 表头底色 | `#E4EDFF` | `#223D61` |
 | 链接与文字强调 | `#1F5ED6` | `#91B9FF` |
 | 主按钮填充 | `#2563EB` | `#3B6ED6` |
-| 文字高亮背景 | `#FFE38C` | `#5A4519` |
+| 文字高亮背景 | `#FFE7B8` | `rgb(255 210 138 / 18%)` |
 
 文字强调色与按钮填充色分别定义；深色模式使用更亮的链接色，同时保留适合白色文字的蓝色按钮。
 
@@ -143,12 +143,12 @@ console.log(message);
 
 | 角色 | 常用类型 | 浅色 | 深色 |
 | --- | --- | --- | --- |
-| 信息蓝 | `note`、`info`、`todo`、`summary` | `#1F5ED6` | `#91B9FF` |
-| 提示青 | `tip`、`hint` | `#086D75` | `#6CCECC` |
-| 成功绿 | `success`、`check`、`done` | `#1F774D` | `#82D8A4` |
-| 警告橙 | `warning`、`question` | `#965000` | `#F4C16F` |
-| 危险红 | `danger`、`error`、`failure`、`bug` | `#B53147` | `#FF9BAE` |
-| 示例紫 | `important`、`example` | `#6D46BC` | `#C7ABFF` |
+| 信息蓝 | `note`、`info`、`todo`、`summary` | `#1D4ED8` | `#93C5FD` |
+| 提示青 | `tip`、`hint` | `#0F766E` | `#B6F7D4` |
+| 成功绿 | `success`、`check`、`done` | `#30612F` | `#A8CBA0` |
+| 警告橙 | `warning`、`question` | `#9B5A0E` | `#FFD28A` |
+| 危险红 | `danger`、`error`、`failure`、`bug` | `#A91F54` | `#F9A8C4` |
+| 示例紫 | `important`、`example` | `#6D43DE` | `#D8C8FF` |
 | 引用灰 | `quote`、`cite` | `#4E607A` | `#B3C4DF` |
 
 同类的原生别名遵循相同颜色。自定义 Callout 可以继续通过 `--callout-color` 和 `--callout-icon` 定义自己的颜色与图标。
@@ -157,12 +157,12 @@ console.log(message);
 
 | 语法角色 | 浅色 | 深色 |
 | --- | --- | --- |
-| 关键字 | `#6742B8` | `#C2A4F4` |
-| 函数 | `#1F5ED6` | `#A8C5FF` |
-| 字符串 | `#236D4B` | `#9FD6B0` |
-| 数值与重要标记 | `#9A4B15` | `#EFBA86` |
-| 注释 | `#5B6C84` | `#9AA6B8` |
-| 运算符与标点 | `#536075` | `#B3BFD1` |
+| 关键字 | `#6D43DE` | `#D8C8FF` |
+| 函数 | `#1D4ED8` | `#60A5FA` |
+| 字符串 | `#2F7A4D` | `#A8CBA0` |
+| 数值与重要标记 | `#B45309` | `#FFD28A` |
+| 注释 | `#64748B` | `#7E91AD` |
+| 运算符与标点 | `#536075` | `#9DB0CA` |
 
 语法色使用 Obsidian 的 `--code-*` 变量。编辑视图与阅读视图使用不同的高亮引擎，同一语言的分词与着色细节可能略有差异。
 

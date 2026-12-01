@@ -8,9 +8,9 @@ Lumen Docs is a lightweight Obsidian theme for clear, comfortable document readi
 
 The theme supports light and dark appearances in Live Preview and Reading view. It uses native Obsidian CSS variables and needs no additional plugins, downloaded fonts, or network services.
 
-Version: **0.1.3**. Requires **Obsidian 1.13.0 or later**.
+Version: **0.1.4**. Requires **Obsidian 1.13.0 or later**.
 
-Version 0.1.3 adds near-white light sidebars and softer document styling. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
+Version 0.1.4 refines heading gradients, blockquote subtlety, OKLCH-mixed semantic callouts, dark highlights, and code syntax contrast while preserving the cloud-white and midnight-blue surfaces. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
 
 ## Preview
 
@@ -96,12 +96,12 @@ Compact styling applies only to non-collapsible `note` callouts and visually hid
 | Sidebar background | `#F9FBFD` | `#111A2B` |
 | Body text | `#1F2329` | `#E2EAF6` |
 | Secondary text | `#596B85` | `#AEBBD0` |
-| Document title | `#173B70` | `#D1E2FF` |
-| Chapter headings | `#2458AE` | `#A3C2F5` |
+| Document title | `#172554` | `#DBEAFE` |
+| Chapter headings | `#1E40AF` | `#93C5FD` |
 | Table header background | `#E4EDFF` | `#223D61` |
 | Links and text accents | `#1F5ED6` | `#91B9FF` |
 | Primary button fill | `#2563EB` | `#3B6ED6` |
-| Text highlight background | `#FFE38C` | `#5A4519` |
+| Text highlight background | `#FFE7B8` | `rgb(255 210 138 / 18%)` |
 
 Text accents and button fills are defined separately. Dark appearance uses brighter links while retaining a blue button fill suited to white labels.
 
@@ -109,24 +109,24 @@ Text accents and button fills are defined separately. Dark appearance uses brigh
 
 | Role | Common types | Light | Dark |
 | --- | --- | --- | --- |
-| Information | `note`, `info`, `todo`, `summary` | `#1F5ED6` | `#91B9FF` |
-| Tip | `tip`, `hint` | `#086D75` | `#6CCECC` |
-| Success | `success`, `check`, `done` | `#1F774D` | `#82D8A4` |
-| Warning | `warning`, `question` | `#965000` | `#F4C16F` |
-| Danger | `danger`, `error`, `failure`, `bug` | `#B53147` | `#FF9BAE` |
-| Example | `important`, `example` | `#6D46BC` | `#C7ABFF` |
+| Information | `note`, `info`, `todo`, `summary` | `#1D4ED8` | `#93C5FD` |
+| Tip | `tip`, `hint` | `#0F766E` | `#B6F7D4` |
+| Success | `success`, `check`, `done` | `#30612F` | `#A8CBA0` |
+| Warning | `warning`, `question` | `#9B5A0E` | `#FFD28A` |
+| Danger | `danger`, `error`, `failure`, `bug` | `#A91F54` | `#F9A8C4` |
+| Example | `important`, `example` | `#6D43DE` | `#D8C8FF` |
 | Quote | `quote`, `cite` | `#4E607A` | `#B3C4DF` |
 
 ### Syntax colors
 
 | Syntax role | Light | Dark |
 | --- | --- | --- |
-| Keywords | `#6742B8` | `#C2A4F4` |
-| Functions | `#1F5ED6` | `#A8C5FF` |
-| Strings | `#236D4B` | `#9FD6B0` |
-| Values and important tokens | `#9A4B15` | `#EFBA86` |
-| Comments | `#5B6C84` | `#9AA6B8` |
-| Operators and punctuation | `#536075` | `#B3BFD1` |
+| Keywords | `#6D43DE` | `#D8C8FF` |
+| Functions | `#1D4ED8` | `#60A5FA` |
+| Strings | `#2F7A4D` | `#A8CBA0` |
+| Values and important tokens | `#B45309` | `#FFD28A` |
+| Comments | `#64748B` | `#7E91AD` |
+| Operators and punctuation | `#536075` | `#9DB0CA` |
 
 Syntax colors use the native `--code-*` variables. Live Preview and Reading view use different syntax engines, so tokenization and some coloring details may differ by language and view.
 
