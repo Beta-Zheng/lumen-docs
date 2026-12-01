@@ -1,5 +1,5 @@
 /*
- * Lumen Docs 0.1.4
+ * Lumen Docs 0.1.5
  * Cloud white, ink-blue headings, and clear semantic color for Obsidian.
  * Copyright (c) 2026 Zheng and Lumen Docs contributors. MIT License.
  */
@@ -153,8 +153,8 @@ body {
   --table-header-background-hover: var(--lumen-table-header);
   --table-header-color: var(--lumen-heading-primary);
   --table-header-weight: 600;
-  --table-row-background-hover: color-mix(in srgb, var(--text-accent) 9%, transparent);
-  --table-row-alt-background-hover: var(--table-row-background-hover);
+  --table-row-background-hover: var(--lumen-table-row-hover-fallback);
+  --table-row-alt-background-hover: var(--lumen-table-row-hover-fallback);
   --image-radius: 8px;
   --hr-thickness: 1px;
   --code-radius: 8px;
@@ -255,6 +255,9 @@ body {
   --lumen-heading-h5: #4b5b75;
   --lumen-heading-h6: #60708b;
   --lumen-table-header: #e4edff;
+  --lumen-table-row-hover-fallback: rgb(15 23 42 / 3%);
+  --lumen-table-row-hover: linear-gradient(90deg, rgb(15 23 42 / 3.5%) 0%, rgb(15 23 42 / 1.5%) 55%, transparent 100%);
+  --lumen-table-hover-bar: #1f5ed6;
   --lumen-tag-tint: 12%;
   --lumen-quote-border: #9db8e0;
   --lumen-quote-background: #f7f9fc;
@@ -268,6 +271,8 @@ body {
   --lumen-callout-strong-tint: 11%;
   --lumen-callout-strong-border: 40%;
   --code-background: #eff4fc;
+  --lumen-inline-code-bg: rgb(15 23 42 / 5.5%);
+  --lumen-inline-code-border: rgb(15 23 42 / 9%);
   --nav-item-background-active: #dce8ff;
   --nav-item-color-active: #1749ab;
   --code-normal: #1f2329;
@@ -336,6 +341,9 @@ body {
   --lumen-heading-h5: #94a6c2;
   --lumen-heading-h6: #7e91ad;
   --lumen-table-header: #223d61;
+  --lumen-table-row-hover-fallback: rgb(255 255 255 / 3.5%);
+  --lumen-table-row-hover: linear-gradient(90deg, rgb(255 255 255 / 4.5%) 0%, rgb(255 255 255 / 2%) 55%, transparent 100%);
+  --lumen-table-hover-bar: #91b9ff;
   --lumen-tag-tint: 18%;
   --lumen-quote-border: #4b6d9e;
   --lumen-quote-background: #1b253a;
@@ -349,6 +357,8 @@ body {
   --lumen-callout-strong-tint: 15%;
   --lumen-callout-strong-border: 48%;
   --code-background: #1e2b42;
+  --lumen-inline-code-bg: rgb(255 255 255 / 8%);
+  --lumen-inline-code-border: rgb(255 255 255 / 11%);
   --nav-item-background-active: #253f66;
   --nav-item-color-active: #bbd4ff;
   --code-normal: #e2eaf6;
@@ -713,6 +723,11 @@ body.lumen-callout-outline .callout {
   font-weight: var(--table-header-weight);
 }
 
+.markdown-rendered tbody tr:hover {
+  background: var(--lumen-table-row-hover);
+  box-shadow: inset 2px 0 0 var(--lumen-table-hover-bar);
+}
+
 /* The live editor owns its table scroller, drag handles and cell selection. */
 
 .markdown-preview-view .el-table {
@@ -747,21 +762,27 @@ body.lumen-callout-outline .callout {
   --lumen-table-cell-padding: 6px 10px;
 }
 
-.markdown-rendered :is(pre,code) {
+.markdown-rendered pre {
   border-radius: var(--code-radius);
+  padding: 16px 18px;
+  line-height: 1.6;
 }
 
 .markdown-rendered pre code {
   background: transparent;
 }
 
-.markdown-rendered pre {
-  padding: 16px 18px;
-  line-height: 1.6;
+.markdown-rendered code:not(pre code),
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  background-color: var(--lumen-inline-code-bg);
+  border: 1px solid var(--lumen-inline-code-border);
+  border-radius: var(--radius-s);
+  padding: .1em .36em;
 }
 
-.markdown-rendered code:not(pre code) {
-  padding: .12em .32em;
+.markdown-rendered th code:not(pre code),
+.cm-table-widget th .cm-inline-code {
+  font-weight: 500;
 }
 
 /* Native embeds, tags and footnotes share the document's quiet structure. */

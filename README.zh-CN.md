@@ -8,9 +8,9 @@
 
 支持浅色与深色外观，适用于实时预览和阅读视图。主题使用原生 CSS 变量，不需要额外插件、字体或网络服务。
 
-当前版本：**0.1.4**。
+当前版本：**0.1.5**。
 
-0.1.4 在保留云白与夜蓝背景基调的前提下，优化了标题梯度、引用权重、OKLCH 语义高亮块、深色文字高亮与代码语法区分度。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
+0.1.5 优化了行内代码胶囊（中性半透明底色与细描边，避免与表头粘连）以及表格行悬停（比行内代码更淡的中性灰渐变底色配合左侧 2px 蓝色指示条）。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
 
 ## 预览
 
