@@ -1,5 +1,5 @@
 /*
- * Lumen Docs 0.1.5
+ * Lumen Docs 0.1.6
  * Cloud white, ink-blue headings, and clear semantic color for Obsidian.
  * Copyright (c) 2026 Zheng and Lumen Docs contributors. MIT License.
  */
@@ -270,22 +270,23 @@ body {
   --lumen-callout-alert-border: 32%;
   --lumen-callout-strong-tint: 11%;
   --lumen-callout-strong-border: 40%;
-  --code-background: #eff4fc;
+  --code-background: #f5f6f8;
+  --code-border-color: #e2e5ea;
   --lumen-inline-code-bg: rgb(15 23 42 / 5.5%);
   --lumen-inline-code-border: rgb(15 23 42 / 9%);
   --nav-item-background-active: #dce8ff;
   --nav-item-color-active: #1749ab;
-  --code-normal: #1f2329;
-  --code-comment: #64748b;
-  --code-keyword: #6d43de;
-  --code-function: #1d4ed8;
-  --code-string: #2f7a4d;
-  --code-value: #b45309;
-  --code-important: #b45309;
-  --code-operator: #536075;
-  --code-property: #7b477c;
-  --code-punctuation: #536075;
-  --code-tag: #a91f54;
+  --code-normal: #383a42;
+  --code-comment: #8b92a0;
+  --code-keyword: #a626a4;
+  --code-function: #4078f2;
+  --code-string: #50a14f;
+  --code-value: #986801;
+  --code-important: #c18401;
+  --code-operator: #0184bc;
+  --code-property: #c18401;
+  --code-punctuation: #383a42;
+  --code-tag: #e45649;
   --lumen-info: #1d4ed8;
   --lumen-tip: #0f766e;
   --lumen-success: #30612f;
@@ -356,22 +357,23 @@ body {
   --lumen-callout-alert-border: 36%;
   --lumen-callout-strong-tint: 15%;
   --lumen-callout-strong-border: 48%;
-  --code-background: #1e2b42;
+  --code-background: #1e1e1e;
+  --code-border-color: #383838;
   --lumen-inline-code-bg: rgb(255 255 255 / 8%);
   --lumen-inline-code-border: rgb(255 255 255 / 11%);
   --nav-item-background-active: #253f66;
   --nav-item-color-active: #bbd4ff;
-  --code-normal: #e2eaf6;
-  --code-comment: #7e91ad;
-  --code-keyword: #d8c8ff;
-  --code-function: #60a5fa;
-  --code-string: #a8cba0;
-  --code-value: #ffd28a;
-  --code-important: #ffd28a;
-  --code-operator: #9db0ca;
-  --code-property: #d4b0da;
-  --code-punctuation: #9db0ca;
-  --code-tag: #f9a8c4;
+  --code-normal: #abb2bf;
+  --code-comment: #7d8799;
+  --code-keyword: #c678dd;
+  --code-function: #61afef;
+  --code-string: #98c379;
+  --code-value: #d19a66;
+  --code-important: #e5c07b;
+  --code-operator: #56b6c2;
+  --code-property: #e5c07b;
+  --code-punctuation: #abb2bf;
+  --code-tag: #e06c75;
   --lumen-info: #93c5fd;
   --lumen-tip: #b6f7d4;
   --lumen-success: #a8cba0;
@@ -710,7 +712,26 @@ body.lumen-callout-outline .callout {
 .markdown-rendered :is(td,th) {
   border-color: var(--table-border-color);
   padding: var(--lumen-table-cell-padding);
-  overflow-wrap: break-word;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.markdown-rendered td {
+  max-width: 360px;
+}
+
+.markdown-rendered td :is(code:not(pre code),a),
+.cm-table-widget td :is(.cm-inline-code,a) {
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+.markdown-rendered td img,
+.cm-table-widget td img {
+  max-height: 120px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 .markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper {
@@ -763,9 +784,18 @@ body.lumen-callout-outline .callout {
 }
 
 .markdown-rendered pre {
+  background-color: var(--code-background);
+  border: var(--code-border-width) solid var(--code-border-color);
   border-radius: var(--code-radius);
   padding: 16px 18px;
   line-height: 1.6;
+}
+
+/* Avoid double frames when code-runner plugins wrap or nest <pre> blocks. */
+.markdown-rendered pre:has(pre) {
+  padding: 0;
+  border: 0;
+  background: transparent;
 }
 
 .markdown-rendered pre code {

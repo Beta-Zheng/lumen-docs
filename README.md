@@ -8,9 +8,9 @@ Lumen Docs is a lightweight Obsidian theme for clear, comfortable document readi
 
 The theme supports light and dark appearances in Live Preview and Reading view. It uses native Obsidian CSS variables and needs no additional plugins, downloaded fonts, or network services.
 
-Version: **0.1.5**. Requires **Obsidian 1.13.0 or later**.
+Version: **0.1.6**. Requires **Obsidian 1.13.0 or later**.
 
-Version 0.1.5 refines inline code pills (neutral translucent fill with subtle border) and table row hover (soft gray gradient with a 2px blue left bar) to stay distinct from table headers. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
+Version 0.1.6 adopts One Light / One Dark code block styling (`#F5F6F8` / `#1E1E1E`), prevents double borders with nested code-runner plugins, and improves wrapping and image height limits inside tables. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
 
 ## Preview
 
@@ -121,12 +121,12 @@ Text accents and button fills are defined separately. Dark appearance uses brigh
 
 | Syntax role | Light | Dark |
 | --- | --- | --- |
-| Keywords | `#6D43DE` | `#D8C8FF` |
-| Functions | `#1D4ED8` | `#60A5FA` |
-| Strings | `#2F7A4D` | `#A8CBA0` |
-| Values and important tokens | `#B45309` | `#FFD28A` |
-| Comments | `#64748B` | `#7E91AD` |
-| Operators and punctuation | `#536075` | `#9DB0CA` |
+| Keywords | `#A626A4` | `#C678DD` |
+| Functions | `#4078F2` | `#61AFEF` |
+| Strings | `#50A14F` | `#98C379` |
+| Values and important tokens | `#986801` / `#C18401` | `#D19A66` / `#E5C07B` |
+| Comments | `#8B92A0` | `#7D8799` |
+| Operators and punctuation | `#0184BC` / `#383A42` | `#56B6C2` / `#ABB2BF` |
 
 Syntax colors use the native `--code-*` variables. Live Preview and Reading view use different syntax engines, so tokenization and some coloring details may differ by language and view.
 
