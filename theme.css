@@ -1,5 +1,5 @@
 /*
- * Lumen Docs 0.1.6
+ * Lumen Docs 0.1.7
  * Cloud white, ink-blue headings, and clear semantic color for Obsidian.
  * Copyright (c) 2026 Zheng and Lumen Docs contributors. MIT License.
  */
@@ -791,10 +791,12 @@ body.lumen-callout-outline .callout {
   line-height: 1.6;
 }
 
-/* Avoid double frames when code-runner plugins wrap or nest <pre> blocks. */
-.markdown-rendered pre:has(pre) {
+/* Avoid double frames when code-runner plugins nest an inner <pre> block. */
+.markdown-rendered pre pre {
+  margin: 0;
   padding: 0;
   border: 0;
+  border-radius: 0;
   background: transparent;
 }
 

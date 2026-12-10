@@ -8,9 +8,9 @@
 
 支持浅色与深色外观，适用于实时预览和阅读视图。主题使用原生 CSS 变量，不需要额外插件、字体或网络服务。
 
-当前版本：**0.1.6**。
+当前版本：**0.1.7**。
 
-0.1.6 将代码块更新为 One Light / One Dark 语法配色（`#F5F6F8` / `#1E1E1E`），修复了部分代码运行插件的嵌套双层边框问题，并优化了表格内长文本折行与图片限高。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
+0.1.7 移除了嵌套代码块规则中的 `:has()` 选择器以符合社区性能规范，并保留 One Light / One Dark 代码块配色（`#F5F6F8` / `#1E1E1E`）与表格折行限高优化。安装文件可从 [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest) 下载。
 
 ## 预览
 

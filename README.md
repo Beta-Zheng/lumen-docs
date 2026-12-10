@@ -8,9 +8,9 @@ Lumen Docs is a lightweight Obsidian theme for clear, comfortable document readi
 
 The theme supports light and dark appearances in Live Preview and Reading view. It uses native Obsidian CSS variables and needs no additional plugins, downloaded fonts, or network services.
 
-Version: **0.1.6**. Requires **Obsidian 1.13.0 or later**.
+Version: **0.1.7**. Requires **Obsidian 1.13.0 or later**.
 
-Version 0.1.6 adopts One Light / One Dark code block styling (`#F5F6F8` / `#1E1E1E`), prevents double borders with nested code-runner plugins, and improves wrapping and image height limits inside tables. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
+Version 0.1.7 removes the `:has()` selector from nested code-block rules while keeping One Light / One Dark code block styling (`#F5F6F8` / `#1E1E1E`) and table wrapping refinements. Download the installation files from [Releases](https://github.com/Beta-Zheng/lumen-docs/releases/latest).
 
 ## Preview
 
